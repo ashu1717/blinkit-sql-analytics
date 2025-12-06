@@ -1,0 +1,11 @@
+# Ignore raw CSV data
+*.csv
+blinkit_sql/*.csv
+
+# Ignore MySQL dumps or temp files
+*.sql~
+*.tmp
+
+# MacOS files
+.DS_Store
+
